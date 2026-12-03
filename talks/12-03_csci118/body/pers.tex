@@ -1,0 +1,159 @@
+\section{Persistent Homology}
+
+\frame{
+    \frametitle{Why Topological Data Analysis?}
+    \framesubtitle{``Data has shape and the shape matters.'' - Carlsson}
+    \begin{block}{}
+        Today, Data is high-dimensional, \onslide<2->{very LARGE,}
+        \onslide<3->{present everywhere}
+        \vspace{.2in}
+        \begin{columns}
+            \column{.32\textwidth}
+            \includegraphics[width=\textwidth]{examples/stanford-reeb}%
+            \\
+            ---------------------\\
+            \scriptsize{Nicolaua, Levine, and Carlsson, PNAS 2011}
+            \column{.32\textwidth}
+            \onslide<2->{\includegraphics[height=0.75in]{examples/cosmic-web}
+            \\
+            ---------------------\\
+            \scriptsize{http://astrobites.com/}
+            }%
+            \column{.32\textwidth}
+            \onslide<3->{
+                \includegraphics[height=0.5in]{examples/chicago-tracks}
+                ---------------------\\
+                \scriptsize{\url{www.mapconstruction.org}}
+            }
+        \end{columns}
+        \vspace{.2in}
+        \onslide<4->{
+        ... and needs to be summarized, compared, and analyzed!
+    }
+
+    \end{block}
+    }
+
+\frame[label=topotransform]{
+    \frametitle{Representing Shapes}
+    \begin{block}{}
+    \centering
+    \only<1->{\includegraphics{topology/pht/transform-gen}}%
+    \end{block}
+}
+
+\frame[label=points]{
+    \frametitle{Example: Point Clouds}
+
+    \centering
+    \only<1>{\includegraphics[height=2in]{topology/balls-points}}%
+    \only<2>{\includegraphics[height=2in]{topology/balls-r2}}%
+    \only<3>{\includegraphics[height=2in]{topology/balls-r2-nerve}}%
+    \only<4>{\includegraphics[height=2in]{topology/balls-r0}}%
+    \only<5>{\includegraphics[height=2in]{topology/balls-r7}}%
+    \only<6->{\includegraphics[height=2in]{topology/balls-r1}}%
+}
+
+\frame{
+    \frametitle{Is One Scale Enough?}
+
+    \begin{figure}
+        \only<1>{\includegraphics[width=\textwidth]{examples/VG_1}}%
+        \only<2>{\includegraphics[width=\textwidth]{examples/VG_2}}%
+        \only<3>{\includegraphics[width=\textwidth]{examples/VG_3}}%
+        \only<4>{\includegraphics[scale=.5]{examples/VanGogh-starry_night}}%
+        \only<5>{\includegraphics[scale=.3]{examples/VanGogh-starry_night}}%
+        \only<6>{\includegraphics[scale=.2]{examples/VanGogh-starry_night}}%
+        \only<7>{\includegraphics[scale=.1]{examples/VanGogh-starry_night}}%
+        \only<8>{\includegraphics[scale=.04]{examples/VanGogh-starry_night}}%
+        \only<9>{\includegraphics[scale=.02]{examples/VanGogh-starry_night}}%
+        \only<10>{\includegraphics[scale=.005]{examples/VanGogh-starry_night}}%
+    \end{figure}
+    \let\thefootnote\relax\footnote{Photo Source: Wikimedia Commons.}
+    }
+
+\frame<2->[label=vangoghBarcodes]{
+    \frametitle{Van Gogh's \emph{Starry Night}}
+    \framesubtitle{Representing Feature Intervals as Barcodes}
+    \begin{block}{}
+        \begin{figure}
+            \only<1>{\includegraphics[width=\textwidth]{examples/vangogh-scales-4}}%
+            \only<2>{\includegraphics[width=\textwidth]{examples/vangogh-scales-01village}}%
+            \only<3>{\includegraphics[width=\textwidth]{examples/vangogh-scales-02moon}}%
+            \only<4>{\includegraphics[width=\textwidth]{examples/vangogh-scales-03brush}}%
+            \only<5>{\includegraphics[width=\textwidth]{examples/vangogh-scales-seeall}}%
+            \only<6>{\includegraphics[width=\textwidth]{examples/vangogh-scales-04aries}}%
+            \only<7>{\includegraphics[width=\textwidth]{examples/vangogh-scales-05all}}%
+        \end{figure}
+    \end{block}
+}
+
+
+\frame<1>{
+    \frametitle{Shape at Different Scales}
+    \centering
+    \only<1>{\includegraphics[height=2in]{topology/pers-maps-circle}}%
+    \only<2->{\includegraphics[height=2in]{topology/pers-maps-b}}%
+}
+
+\frame{
+\frametitle{Interpreting Persistence Diagrams}
+
+\begin{block}{Easy Example}
+  \begin{columns}
+    \column{.45\textwidth}
+      \centering
+      \includegraphics[height=1in]{topology/balls-r1}%
+    \column{.45\textwidth}
+      \centering
+      \only<1>{\includegraphics[height=1in]{topology/balls-dgm}}%
+      \only<2->{\includegraphics[height=1in]{topology/balls-dgm-threshold}}%
+  \end{columns}
+\end{block}
+
+\onslide<3->{
+\begin{block}{Astronomically Hard Example}
+  \begin{columns}
+    \column{.45\textwidth}
+      \centering
+      \includegraphics[height=1in]{examples/cosmic-web}
+    \column{.45\textwidth}
+     \centering
+      \only<1-3>{\includegraphics[height=.75in]{topology/grf2}}%
+      \only<4->{\includegraphics[height=.75in]{topology/grf2-band}}%
+      \\
+   ---------------------\\
+   \tiny{Figure c/o Jessi Cisewski-Kehe}
+  \end{columns}
+\end{block}
+}%
+}
+
+\frame{
+    \frametitle{Things We Do}
+
+    \begin{columns}
+        \column{.45\textwidth}
+        \begin{block}{Applications:}
+            \begin{itemize}
+                \pause \item Astronomy
+                \pause \item Road Network Reconstruct.
+                \pause \item Road Network Comparison
+                \pause \item Graph Analysis
+                \pause \item Physics-Based Simulations
+                \pause \item Prostate Cancer Histology
+            \end{itemize}
+        \end{block}
+        \column{.45\textwidth}
+        \begin{block}{Daily Work:}
+            \begin{itemize}
+                \pause \item Developing Algorithms
+                \pause \item Proving Properties
+                \pause \item Writing
+                \pause \item Revising
+                \pause \item Investigating New Areas
+                \pause \item Writing Code
+            \end{itemize}
+        \end{block}
+    \end{columns}
+    }
