@@ -2,6 +2,7 @@
 
 ## TODO: today-ish
 
+* Research: geometric tomography notes
 * Paper: refine faithfull counterexample 
 * Class: create worksheet
 * Class: add module 4 to website
