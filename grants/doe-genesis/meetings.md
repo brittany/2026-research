@@ -1,6 +1,6 @@
 # Meeting Notes
 
-## 14 December 2026
+## 15 December 2026
 
 * dimitry: sciml, hpc
 * automated reasoning, verification
@@ -32,6 +32,16 @@
 * tda
 * research themese, evidence
 * scidac, a couple instituties, and they have partnerships (computing +X)
+
+## 15 December 2026
+
+* 20 -> 18
+* drop quantum
+* connect to biotechnlogy core maybe
+* check what the restrictions on the challenge areas are
+* deliverable related. focus on the direct outcomes.
+    - main: train students
+    - what do these students advance what DOE does
 
 ## 4 November 2026
 
