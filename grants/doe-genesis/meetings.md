@@ -1,5 +1,38 @@
 # Meeting Notes
 
+## 14 December 2026
+
+* dimitry: sciml, hpc
+* automated reasoning, verification
+* binhai: compgeom, string algorithms and comp bio
+* arnur: tda, sciml
+* brendan: algorithms, graph algo, comp bio
+
+* ask about other labs genesis funding perhaps?
+    - LBNL: phase 1 in area 20, and topic a
+
+* bm: decompose flow graph, pan genomic graphs
+* bz: formulate a biological problem onto a graph. the graph is sometimes really
+  large. enumerate top 30 solutions within a certain timeframe. Usually NP hard.
+  Another thing is trying to use private AI models to use xxx sequencing.
+  success rate is currently like 60%.
+* cm: solving logical formulas, and how do you model tasks, how to take that
+  general idea nd checking the outputs of gen AI models in order to get the
+  soundness/correctness of formal gurantees (e.g., doing a synthesis loop where
+  the gen AI produces programs, that you tie into formal verirication). also
+  interested in if you can combine them.
+
+* paragraph on each, and we can meditate on those.
+
+* graphs: sparsity of graphs
+* biology: someone genomics
+* no formal methods
+* security: sciML and data poisoning, defenses, under cybersecuirty, what if
+  someone was tryting to attack these things.
+* tda
+* research themese, evidence
+* scidac, a couple instituties, and they have partnerships (computing +X)
+
 ## 4 November 2026
 
 * why this challenge area?
