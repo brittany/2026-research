@@ -1,5 +1,19 @@
 # Meeting Notes
 
+## 22 December 2026
+
+Brittany, Bryce, Binhai, Neda
+
+* confirmed 3 labs and 2 industry
+* Neda has some contacts at Google
+* todos:
+    - Neda: start with getting research `stuff' organized 
+    - Brittany: Tracy, Helaina: what exactly goes into `management plan'
+    - Bryce: 
+    - Binhai: references, stats 
+* tomorrow:
+    - Neda can't do 2-3:30
+
 ## 15 December 2026
 
 * dimitry: sciml, hpc
