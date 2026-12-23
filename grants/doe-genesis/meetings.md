@@ -1,5 +1,35 @@
 # Meeting Notes
 
+## 23 December 2026
+
+* Brittany, Matt, Charlie, Colin
+
+* industry partner logistics
+* funding/budget things
+    - mentor visits with labs/industry in first year
+    - labs: travel, stipend, $5kx4 compute resources. 
+    - can't `gift' things to them, so need to federal government. (check with T
+      & H) 
+    - justification: Binhai as PHD Director (keeping track of graduation and
+      retention stuff), Charlie leading seminar course
+* phd program
+    - new track
+    - seminar course (suggested by Charlie), SI+X
+    - matching students with research experiences: categorizing different
+      opportunites that we are currently aware of, looking for some set of
+      students for each of those categories. Integrate into application process.
+      Facilitate proces for mentors being involved in the research projects as
+      the go along, so matches theme/direction of the dissertation.
+* matching of lab/industry/academic.
+* SI + X. how many X's should we have? bio, secuiry, tda, formal methods, data
+  analysis. 4 areas, might eb aligned with four challenge areas.
+* outcomes: job placements, recruitment and retention of scholars, some
+  measurement of quality of the students
+* Matt/Brittany - empower retention
+* backup plan if scholars aren't retained.
+    - transitioning other PhD students
+    - extending beyond y5, with enhanced PhD (might not be 50k though)
+
 ## 22 December 2026
 
 Brittany, Bryce, Binhai, Neda
