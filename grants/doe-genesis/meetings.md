@@ -1,8 +1,55 @@
 # Meeting Notes
 
+## 29 December 2026, PM meeting
+
+talking points:
+- names of labs
+- industry letters, etc
+- subaward budgets
+- industry
+- proposal tasks
+- figures!
+    - timeline for schedule for scholar
+
+* IIAI connection: Jason? Kristin?
+* data science core
+* retreat: 
+    - assessment as part of that, might need iteration
+    - a form of retention
+    - IRB? I'll add to DM plan
+* what the shape of the 4 year program will be.
+    - grad visit day (TODO: BUDGET) 
+* admission
+    - citizens/perm residense
+    - advertising: CRA, listervs, (TODO: add advert fees to budget), REU, direct
+      contacts of nearby universities, funding for travel. be clear on what
+      we're looking for in terms of research interest.
+    - indicating lab-fit interests in application
+* HO: training program: want to see that they are the top-tier students, add a
+  section on what the selection criteria should be (explicitly state that it
+  should be above what our standard standards are), incentivize prior research,
+  MS degree, REU at MSU, industrial experience
+* defining the research proposal:  initially, start with possible general
+  projects. but, ultimately, it will be fellow-driven. having lab/industry
+  collab with student and faculty before internship. maybe more committee
+  check-ins (modify qual, extra committee check-in, proposal, defense),
+  as a back-up plan if it doesn't work. "what is that I can propose
+  that can help us understand that problem/reseach area better?"
+* retreat, yearly, with everyone.
+* coursework:
+    - somehow have less courses?
+    - maybe start early and have a summer-course? 
+    - internship credits as coursework (TODO: in budget)
+* institutional commitments:
+    - help with advertising / recruitment
+    - 
+
+TODO next:
+- PNNL, LBNL double check we have everything
+
 ## 23 December 2026
 
-* Brittany, Matt, Charlie, Colin
+* Brittany, Matt, Charlie, Brendan, Colin
 
 * industry partner logistics
 * funding/budget things
