@@ -1,8 +1,9 @@
-# October TODOs and ToDONEs
+# DECEMBER TODOs and ToDONEs
 
 ## TODO: today-ish
 
-* Service: Prep talk for Reese's class
+* book JMM
+* NC travel: CR and Merri
 * Grants: Overdue Reports!
 * Class: complete exam grading
 * Class: grade project 1
@@ -24,5 +25,11 @@
 * Papers:
     - ordering descriptors
 * (Dec 15) letter for Alex O
+* long-term
+    - followup with Hamilton from NNU about undergrad->grad pipeline supporting
+    - followup with Gallagher about MT credentialing of teachers in CS being too
+      much
 
 ## Done
+
+* Service: Prep talk for Reese's class
