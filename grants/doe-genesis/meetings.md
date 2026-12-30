@@ -46,6 +46,12 @@ talking points:
 
 TODO next:
 - PNNL, LBNL double check we have everything
+- email research blurbs, asking for
+    * potential connections to other partners
+    * selected references highlighting strengths of the potential mentor / group
+      within the lab/industry
+    * (if blurb didn't give it) general interests/directions the lab/industry is
+      going/is interested in.
 
 ## 23 December 2026
 
