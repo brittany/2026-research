@@ -53,6 +53,7 @@ TODO next:
     * (if blurb didn't give it) general interests/directions the lab/industry is
       going/is interested in.
 - facilities / IIAI blurb
+- external evaluation
 
 ## 23 December 2026
 
